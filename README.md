@@ -1,2 +1,2 @@
 # DataRecovery
-host my Data Recovery Project
+Appy Greedy Algorithm for Assignment 1
